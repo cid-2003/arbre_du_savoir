@@ -1,0 +1,219 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+
+:root {
+  /* Couleurs principales - Thème "Arbre du Savoir" */
+  --primary-color: #2c3d1f; /* Vert foncé profond (du logo) */
+  --secondary-color: #c9a963; /* Or doré (arbre du logo) */
+  --accent-color: #7fa84f; /* Vert feuillage (feuilles du logo) */
+
+  /* Arrière-plans */
+  --bg-main: #f5f3ee; /* Beige très clair (papier ancien) */
+  --bg-card: #ffffff; /* Blanc pur */
+  --bg-hover: #e8e5dc; /* Beige clair hover */
+  --bg-dark: #1f2b1a; /* Vert très foncé (navbar mobile) */
+
+  /* Textes */
+  --text-primary: #2c3d1f; /* Vert foncé */
+  --text-secondary: #6b7a5c; /* Vert grisâtre */
+  --text-light: #a8b59a; /* Vert clair */
+  --white-color: #ffffff;
+  --black-color: #2c3d1f;
+
+  /* Anciennes variables pour compatibilité */
+  --purple-color: #7fa84f;
+  --pink-color: #c9a963;
+  --grey-color: #e8e5dc;
+  --light-black-color: #6b7a5c;
+
+  /* Effets */
+  --transition: all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --shadow-sm: 0 2px 8px rgba(45, 62, 80, 0.08);
+  --shadow-md: 0 4px 16px rgba(45, 62, 80, 0.12);
+  --shadow-lg: 0 8px 24px rgba(45, 62, 80, 0.16);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 10px;
+}
+
+body {
+  font-size: 1.6rem;
+  line-height: 1.7;
+  font-family: "Inter", sans-serif;
+  color: var(--text-primary);
+  background-color: var(--bg-main);
+}
+
+/* resets */
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+button {
+  outline: 0;
+  border: none;
+  font-family: "Playfair Display", sans-serif;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+input {
+  border: none;
+  outline: 0;
+  font-family: inherit;
+  font-size: 1.6rem;
+}
+
+.resize-animation-stopper * {
+  animation: none !important;
+  transition: none !important;
+}
+
+/* Background */
+.bg-pink {
+  background-color: var(--secondary-color);
+}
+.bg-purple {
+  background-color: var(--accent-color);
+}
+.bg-white {
+  background-color: var(--white-color);
+}
+.bg-primary {
+  background-color: var(--primary-color);
+}
+
+/* Text color */
+.text-black {
+  color: var(--text-primary);
+}
+.text-white {
+  color: var(--white-color);
+}
+.text-purple {
+  color: var(--accent-color);
+}
+.text-orange {
+  color: var(--secondary-color);
+}
+.text-light-black {
+  color: var(--text-secondary);
+}
+.text-uppercase {
+  text-transform: uppercase;
+}
+.text-center {
+  text-align: center;
+}
+.text-capitalize {
+  text-transform: capitalize;
+}
+.text-italic {
+  font-style: italic;
+}
+
+/* Font weight */
+.fw-3 {
+  font-weight: 300;
+}
+.fw-4 {
+  font-weight: 400;
+}
+.fw-5 {
+  font-weight: 500;
+}
+.fw-6 {
+  font-weight: 600;
+}
+.fw-7 {
+  font-weight: 700;
+}
+.fw-8 {
+  font-weight: 800;
+}
+.fw-9 {
+  font-weight: 900;
+}
+
+/* Font size */
+.fs-15 {
+  font-size: 1.5rem;
+}
+.fs-16 {
+  font-size: 1.6rem;
+}
+.fs-17 {
+  font-size: 1.7rem;
+}
+.fs-18 {
+  font-size: 1.8rem;
+}
+.fs-20 {
+  font-size: 2rem;
+}
+.fs-22 {
+  font-size: 2.2rem;
+}
+.fs-24 {
+  font-size: 2.4rem;
+}
+.fs-26 {
+  font-size: 2.6rem;
+}
+
+.ls-1 {
+  letter-spacing: 1px;
+}
+.ls-2 {
+  letter-spacing: 2px;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.flex-sb {
+  justify-content: space-between;
+}
+
+.flex-c {
+  justify-content: center;
+}
+
+.grid {
+  display: grid;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section-title h2 {
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 18px 0 24px 0;
+  color: var(--primary-color);
+}

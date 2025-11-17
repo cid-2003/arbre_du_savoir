@@ -1,0 +1,313 @@
+.book-details {
+  padding: 4rem 0 6rem;
+  background: linear-gradient(180deg, var(--bg-main) 0%, #eef2e6 100%);
+  min-height: 100vh;
+}
+
+/* Bouton retour */
+.back-btn {
+  margin-bottom: 3rem;
+  padding: 1rem 2rem;
+  gap: 1rem;
+  background-color: var(--bg-card);
+  border-radius: 10px;
+  border: 2px solid var(--bg-hover);
+  transition: var(--transition);
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.back-btn:hover {
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  border-color: var(--primary-color);
+  transform: translateX(-5px);
+}
+
+/* Card principale */
+.book-details-card {
+  background-color: var(--bg-card);
+  border-radius: 20px;
+  padding: 3rem;
+  box-shadow: 0 10px 40px rgba(44, 61, 31, 0.15);
+  border: 1px solid rgba(201, 169, 99, 0.2);
+}
+
+.book-details-content {
+  gap: 4rem;
+  align-items: flex-start;
+}
+
+/* Image */
+.book-details-img-wrapper {
+  position: relative;
+}
+
+.book-details-img {
+  position: relative;
+  max-width: 400px;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 48px rgba(44, 61, 31, 0.25);
+}
+
+.book-details-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  border: 4px solid var(--secondary-color);
+}
+
+.img-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(44, 61, 31, 0.3) 100%
+  );
+  pointer-events: none;
+}
+
+/* Informations */
+.book-details-info {
+  flex: 1;
+}
+
+.book-title {
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 2.5rem;
+  font-family: "Playfair Display", serif;
+  line-height: 1.3;
+}
+
+/* Meta items */
+.book-meta-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background: linear-gradient(
+    135deg,
+    rgba(245, 243, 238, 0.5),
+    rgba(232, 236, 217, 0.5)
+  );
+  border-radius: 12px;
+  border-left: 4px solid var(--accent-color);
+  margin-bottom: 1.5rem;
+}
+
+.meta-icon {
+  font-size: 2rem;
+  color: var(--secondary-color);
+  margin-top: 0.3rem;
+  flex-shrink: 0;
+}
+
+.meta-label {
+  display: block;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.meta-value {
+  font-size: 1.7rem;
+  color: var(--primary-color);
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Description */
+.book-description {
+  margin: 3rem 0;
+  padding: 2.5rem;
+  background-color: rgba(127, 168, 79, 0.08);
+  border-radius: 12px;
+  border: 1px solid rgba(127, 168, 79, 0.2);
+}
+
+.description-title {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+}
+
+.description-icon {
+  color: var(--accent-color);
+}
+
+.description-text {
+  font-size: 1.6rem;
+  line-height: 1.9;
+  color: var(--text-primary);
+  opacity: 0.9;
+  margin: 0;
+}
+
+/* Section téléchargement */
+.download-section {
+  margin-top: 3rem;
+  padding: 2.5rem;
+  background: linear-gradient(
+    135deg,
+    rgba(201, 169, 99, 0.1),
+    rgba(127, 168, 79, 0.1)
+  );
+  border-radius: 12px;
+  border: 2px dashed var(--secondary-color);
+}
+
+.download-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+}
+
+.download-buttons {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.download-btn {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.2rem 2.5rem;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.5rem;
+  transition: var(--transition);
+  border: 2px solid transparent;
+}
+
+.btn-icon {
+  font-size: 2rem;
+}
+
+.pdf-btn {
+  background: linear-gradient(135deg, var(--primary-color), #3a5235);
+  color: var(--white-color);
+  box-shadow: 0 4px 16px rgba(44, 61, 31, 0.3);
+}
+
+.pdf-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 24px rgba(44, 61, 31, 0.4);
+  border-color: var(--secondary-color);
+}
+
+.epub-btn {
+  background: linear-gradient(135deg, var(--secondary-color), #d4b574);
+  color: var(--primary-color);
+  box-shadow: 0 4px 16px rgba(201, 169, 99, 0.3);
+}
+
+.epub-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 24px rgba(201, 169, 99, 0.4);
+  border-color: var(--accent-color);
+}
+
+/* Message pas de téléchargement */
+.no-download-msg {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem 2rem;
+  background-color: rgba(201, 169, 99, 0.15);
+  border-radius: 10px;
+  border: 1px solid rgba(201, 169, 99, 0.3);
+}
+
+.no-download-icon {
+  font-size: 2.4rem;
+}
+
+.no-download-msg p {
+  color: var(--text-secondary);
+  font-style: italic;
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+/* Responsive */
+@media screen and (min-width: 900px) {
+  .book-details-content {
+    grid-template-columns: 400px 1fr;
+    gap: 5rem;
+  }
+}
+
+@media screen and (max-width: 899px) {
+  .book-details-card {
+    padding: 2.5rem 2rem;
+  }
+
+  .book-title {
+    font-size: 2.6rem;
+  }
+
+  .book-details-img {
+    max-width: 100%;
+    margin-bottom: 3rem;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .book-details {
+    padding: 3rem 0 4rem;
+  }
+
+  .book-details-card {
+    padding: 2rem 1.5rem;
+    border-radius: 16px;
+  }
+
+  .back-btn {
+    padding: 0.8rem 1.5rem;
+    font-size: 1.5rem;
+  }
+
+  .book-title {
+    font-size: 2.2rem;
+  }
+
+  .book-meta-item {
+    padding: 1.2rem;
+  }
+
+  .book-description {
+    padding: 2rem;
+  }
+
+  .download-section {
+    padding: 2rem;
+  }
+
+  .download-buttons {
+    flex-direction: column;
+  }
+
+  .download-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
