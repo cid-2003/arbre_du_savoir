@@ -4,10 +4,28 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="./src/images/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1C3B5E"> 
+    <meta
+      name="description"
+      content="Web site created using create-react-app"
+    />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
     <title>cid-book</title>
   </head>
+  <noscript>You need to enable Javascript to run this app.</noscript>
+  <div class="" id="root"></div>
+  <script>
+    let resizeTimer;
+    window.addEventListener("resize", () =>{
+      document.body.classList.add("resize-animation-stopper");
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() =>{
+        document.body.classList.remove("resize-animation-stopper");
+      }, 400)
+    });
+  </script>
   <body>
-    <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

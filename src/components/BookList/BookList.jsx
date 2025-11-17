@@ -9,8 +9,10 @@ const BookList = () => {
 
   if (loading) return <Loading />;
 
+  // Pour limiter l'affichage des livres
   const limitedBooks = books.slice(0, 30);
 
+  // SI aucun livre n'a été trouvé
   if (limitedBooks.length === 0) {
     return (
       <section className="booklist">
@@ -31,6 +33,7 @@ const BookList = () => {
     );
   }
 
+  // Si des livres sont trouvés affichent lès
   return (
     <section className="booklist">
       <div className="container">

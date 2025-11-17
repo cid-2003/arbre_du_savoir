@@ -1,3 +1,19 @@
-# https://www.robotstxt.org/robotstxt.html
+//Ce fichier est utilisé par les robots des moteurs de recherche (comme Googlebot) pour leur indiquer quelles parties de votre site ils peuvent (ou ne peuvent pas) explorer et indexer.
+//Il est essentiel pour le  réferencement (SEO).
 User-agent: *
 Disallow:
+//Champ Disallow vide signifie que j'autorise tous les agents utilisateurs à pacourir et index tout le site.
+
+
+
+//Manifest.json
+Ce fichier fournit des métadonnées pour les Progressive Web Apps (PWA). Il indique au navigateur comment votre application doit apparaître si un utilisateur choisit de l'installer sur son appareil (écran d'accueil du téléphone ou bureau).
+//Il définit :
+
+    Le nom court/long de l'application.
+
+    Les chemins vers les icônes de différentes tailles.
+
+    La couleur de thème et d'arrière-plan.
+
+    Le mode d'affichage (standalone).
